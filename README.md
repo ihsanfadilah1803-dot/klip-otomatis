@@ -1,2 +1,22 @@
-# klip-otomatis
-Klip Otomatis: auto-cut long videos into short clips (9:16 vertical, blur background, speaker follow, watermark, titles). Free, Windows 64-bit, runs locally on your PC. For videos you own or have permission to use. SHA-256 of Setup v1.0.0: fba0bd6e9e83033b7bb8b84cb15e15c83b007b2025fbd8a316d0bbf3417540cc
+# Klip Otomatis
+
+Potong video panjang jadi klip pendek secara otomatis. Gratis, untuk Windows 64-bit.
+
+## Unduh
+Buka halaman [Releases](../../releases/latest) dan unduh berkas **Setup_KlipOtomatis_x.x.x.exe**
+di bagian Assets. (Abaikan "Source code (zip/tar.gz)", itu bukan aplikasinya.)
+
+## Fitur
+- Momen dari suara paling ramai atau dari isi ucapan (transkripsi di komputer sendiri)
+- Vertikal 9:16: dipotong, gambar utuh dengan latar blur, atau mengikuti pembicara
+- Watermark/logo dan judul teks
+
+## Catatan
+- Windows mungkin menampilkan peringatan SmartScreen: klik "More info", lalu "Run anyway".
+- Mode "Isi ucapan" butuh internet dan sekitar 150 MB saat pertama dipakai.
+- Gunakan hanya dengan video milik sendiri atau yang sudah ada izinnya.
+
+## Ada masalah?
+Buka tab **Issues**, lalu ceritakan masalahnya. Berkas catatan ada di
+`%LOCALAPPDATA%\KlipOtomatis\log.txt`. Periksa dulu isinya sebelum diposting, karena bisa memuat
+nama berkas video dan nama folder di komputer Anda.
